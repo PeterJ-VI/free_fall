@@ -1,4 +1,4 @@
-# Distance that an object free falls during a given time
+# Free fall distance using formula: d = 0.5 * g * t^2
 gravity = 1.62 #m/s^2
 time = 10 #s
 distance = 0.5 * gravity * time ** 2
