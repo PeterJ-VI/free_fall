@@ -1,6 +1,6 @@
 # Time for an object to free fall from a given height
 import math
-gravity = 9.81
+gravity = 24.79
 height = 10
 time = math.sqrt(2* height/gravity)
 time_round = round(time, 2)
